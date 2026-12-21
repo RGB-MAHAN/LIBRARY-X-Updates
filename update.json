@@ -1,0 +1,25 @@
+{
+  "versionCode": 17,
+  "versionName": "0.5.12",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.12-17/LIBRARY-X-0.5.12.apk",
+  "apkSizeBytes": 19229402,
+  "apkSha256": "2ae2d36da3fe6c9efb7a6786196b7ae395d8247f12a7a4315e71520dedd08229",
+  "releaseNotes": [
+    "صفحهٔ اشتراک اضافه شد؛ وضعیت فعال یا غیرفعال را نشان می‌دهد و با لمس آن، جزئیات اعتبار و تاریخ پایان نمایش داده می‌شود.",
+    "همگام‌سازی ابری مقاوم‌تر شد؛ نشست حساب پیش از ثبت بررسی می‌شود، دانلودهای ناموفق یک بار دوباره امتحان می‌شوند و خطای یک کتاب، همگام‌سازی بقیه را متوقف نمی‌کند.",
+    "برای هر کتاب محلی در کتابخانه، دکمهٔ همگام‌سازی جداگانه اضافه شد.",
+    "در ارتباط‌های پذیرفته‌شده، بخش «کتاب‌های دوست» مشخصات کتاب‌های ابری دوست را نمایش می‌دهد؛ PDF فقط با انتخاب «دانلود PDF و افزودن به کتابخانه» دریافت می‌شود."
+  ],
+  "updateType": "apk",
+  "minimumSupportedVersionCode": null,
+  "publishedAt": "2026-12-06T19:24:57Z",
+  "delta": {
+    "fromVersionCode": 16,
+    "fromApkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.12-17/LIBRARY-X-0.5.11-to-0.5.12.bsdiff",
+    "patchSha256": "7e73ae434c3178b846e9c44c85cdcdd3f97f2ccaa95b14bc9199bfff94cede68",
+    "patchSizeBytes": 6615068,
+    "targetApkSizeBytes": 19229402,
+    "targetApkSha256": "2ae2d36da3fe6c9efb7a6786196b7ae395d8247f12a7a4315e71520dedd08229"
+  }
+}
